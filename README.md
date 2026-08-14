@@ -1,74 +1,32 @@
-# python-cli
+# $repo
 
-[![CI](https://img.shields.io/badge/ci-passing-brightgreen)](https://github.com/Enzim3-sudo/python-cli/actions)
+[![CI](https://img.shields.io/badge/ci-passing-brightgreen)](https://github.com/yourname/$repo/actions)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-A simple Python CLI template for learning open-source contributions.
+Short description of the project.
 
-## Quick Start
-
-### Clone the repository
+Quick start
 
 ```bash
-git clone https://github.com/Enzim3-sudo/python-cli.git
-cd python-cli
+# python-cli
+python -m python_cli.main --name you
+
+# js-lib
+node test/test.js
+
+# go-microservice
+go run ./cmd/server
 ```
 
-### Create a virtual environment
-
-```bash
-python -m venv .venv
-source .venv/bin/activate
-```
-
-### Install the project
-
-```bash
-pip install -e .
-```
-
-### Run the application
-
-```bash
-python -m python_cli.main --name "John Doe"
-```
-
-Example output:
-
-```text
-Hello, John Doe!
-```
-
-### Display available options
-
-```bash
-python -m python_cli.main --help
-```
-
-## Resources
-
-- [CONTRIBUTING.md](CONTRIBUTING.md)
-- [ONBOARDING.md](ONBOARDING.md)
-- [GUIDE_GOOD_FIRST_ISSUES.md](GUIDE_GOOD_FIRST_ISSUES.md)
+Resources:
+- CONTRIBUTING.md
+- ONBOARDING.md
+- GUIDE_GOOD_FIRST_ISSUES.md
 
 ## Development
 
-Install dev dependencies:
-
-```bash
-pip install -r requirements-dev.txt
-```
-
-(or `pip install pytest flake8`)
-
-Run tests:
-
-```bash
-pytest
-```
-
-Run linter:
-
-```bash
-flake8 src
-```
+Set up virtualenv: python -m venv .venv
+Activate: source .venv/bin/activate
+Install dev deps: pip install -r requirements-dev.txt (or pip install pytest flake8)
+Run tests: pytest
+Run linter: flake8 src
